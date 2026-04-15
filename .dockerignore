@@ -1,0 +1,12 @@
+target/*
+!target/book-manager.jar
+src/
+maven/
+.git
+.gitignore
+*.md
+pom.xml
+.mvn/
+mvnw*
+Dockerfile
+.dockerignore

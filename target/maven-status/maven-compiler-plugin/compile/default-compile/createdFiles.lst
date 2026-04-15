@@ -1,0 +1,15 @@
+com\library\controller\ReaderController.class
+com\library\repository\ReaderRepository.class
+com\library\repository\BookRepository.class
+com\library\repository\BorrowRecordRepository.class
+com\library\service\BookService.class
+com\library\controller\StatisticsController.class
+com\library\service\BorrowRecordService.class
+com\library\entity\BorrowRecord.class
+com\library\common\Result.class
+com\library\controller\BookController.class
+com\library\BookManagementApplication.class
+com\library\entity\Book.class
+com\library\controller\BorrowRecordController.class
+com\library\entity\Reader.class
+com\library\service\ReaderService.class
